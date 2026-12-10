@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eee9df" />
+    <title>Minimalist - Vitamin C 10%</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Minimalist home">
+        <img src="./Logo.png?v=refined" alt="Minimalist" />
+      </a>
+      <nav class="nav-actions" aria-label="Product information">
+        <a href="#reviews">Customer Reviews</a>
+        <a href="#faqs">FAQs</a>
+        <a class="buy-now" href="#product">Buy Now</a>
+        <button class="cart-toggle" type="button" aria-label="Open cart">
+          Cart <span class="cart-count" aria-live="polite">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="frame-section" id="top" aria-label="Product animation">
+        <div class="sticky-stage">
+          <canvas id="frameCanvas"></canvas>
+          <h2 class="intro-title">
+            <span class="intro-title-main"
+              >Vitamin C <span class="intro-title-accent">10%</span></span
+            >
+            <span class="intro-title-subheading">Face Serum</span>
+          </h2>
+        </div>
+      </section>
+      <section class="ingredients-page" aria-label="Product ingredients">
+        <div class="ingredients-section" aria-labelledby="ingredients-title">
+          <div class="ingredients-copy">
+            <p class="ingredients-eyebrow"><span>01</span> / THE FORMULA</p>
+            <h1 id="ingredients-title">
+              Ingredients that make it <span>unique.</span>
+            </h1>
+
+            <div class="ingredient-list">
+              <article class="ingredient">
+                <div class="ingredient-heading">
+                  <span class="ingredient-number">01</span>
+                  <h2>Vitamin C <span>(Ethyl Ascorbic Acid)</span></h2>
+                </div>
+                <p>
+                  Proven antioxidant that visibly brightens dull skin and fades
+                  dark spots.
+                </p>
+              </article>
+
+              <article class="ingredient">
+                <div class="ingredient-heading">
+                  <span class="ingredient-number">02</span>
+                  <h2>Acetyl Glucosamine</h2>
+                </div>
+                <p>
+                  Lightens skin tone and promotes synthesis of Hyaluronic Acid
+                  to improve hydration.
+                </p>
+              </article>
+
+              <article class="ingredient">
+                <div class="ingredient-heading">
+                  <span class="ingredient-number">03</span>
+                  <h2>Gluconolactone <span>(PHA)</span></h2>
+                </div>
+                <p>
+                  Gently exfoliates, functions as humectants and provides
+                  protection from UV Radiations.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="ingredient-visual" aria-hidden="true">
+            <img
+              class="ingredient-panel-image"
+              src="./ingredient-product-panel.png"
+              alt=""
+            />
+          </aside>
+        </div>
+      </section>
+
+      <section class="shop-section" id="product" aria-labelledby="product-title">
+        <div class="store-main">
+          <div class="product-layout">
+            <div class="product-gallery">
+              <div class="product-photo">
+                <img
+                  class="product-main-image"
+                  src="./product-bottle.png"
+                  alt="Minimalist Vitamin C 10% Face Serum bottle"
+                />
+                <div class="magnifier-lens" aria-hidden="true"></div>
+                <button
+                  class="gallery-arrow gallery-arrow--previous"
+                  type="button"
+                  aria-label="Show previous image"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m15 18-6-6 6-6"></path>
+                  </svg>
+                </button>
+                <button
+                  class="gallery-arrow gallery-arrow--next"
+                  type="button"
+                  aria-label="Show next image"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                </button>
+                <span class="product-badge">Best Seller</span>
+              </div>
+              <div class="product-thumbnails" role="group" aria-label="Product images">
+                <button
+                  class="product-thumbnail is-selected"
+                  type="button"
+                  aria-label="View product bottle"
+                  aria-pressed="true"
+                  data-image="./product-bottle.png"
+                  data-alt="Minimalist Vitamin C 10% Face Serum bottle"
+                >
+                  <img src="./product-bottle.png" alt="" />
+                </button>
+                <button
+                  class="product-thumbnail"
+                  type="button"
+                  aria-label="View product benefits"
+                  aria-pressed="false"
+                  data-image="./product-info-brightening.png"
+                  data-alt="Vitamin C 10% serum benefits and skin brightening information"
+                >
+                  <img src="./product-info-brightening.png" alt="" />
+                </button>
+                <button
+                  class="product-thumbnail"
+                  type="button"
+                  aria-label="View usage and skin type information"
+                  aria-pressed="false"
+                  data-image="./product-info-usage.png"
+                  data-alt="Information about suitable skin types and how and when to use the serum"
+                >
+                  <img src="./product-info-usage.png" alt="" />
+                </button>
+              </div>
+            </div>
+
+            <div class="product-information">
+              <p class="product-eyebrow">DAILY BRIGHTENING SERUM</p>
+              <h2 id="product-title">Vitamin C 10% Face Serum</h2>
+              <a class="product-rating" href="#reviews" aria-label="Rated 4.5 out of 5, based on 2,290 reviews">
+                <span class="rating-stars" aria-hidden="true">★★★★★</span>
+                <span>4.5</span>
+                <span class="rating-divider" aria-hidden="true">·</span>
+                <span>2,290 reviews</span>
+              </a>
+              <p class="product-description">
+                A glow-boosting serum that brightens and tones sun-damaged, dull skin
+                and the appearance of dark spots.
+              </p>
+
+              <ul class="product-benefits" aria-label="Product benefits">
+                <li>Helps brighten dull-looking skin</li>
+                <li>Helps reduce the appearance of dark spots</li>
+                <li>Lightweight, hydrating daily formula</li>
+              </ul>
+
+              <div class="product-size">
+                <span class="field-label">Size</span>
+                <button class="size-option" type="button" aria-pressed="true">30 ml</button>
+              </div>
+
+              <div class="product-price">
+                <strong>₹284</strong>
+                <del>₹299</del>
+                <span class="discount-label">5% off</span>
+                <span class="tax-note">Inclusive of all taxes</span>
+              </div>
+
+              <div class="product-actions">
+                <div class="quantity-control" aria-label="Quantity">
+                  <button class="quantity-decrease" type="button" aria-label="Decrease quantity">−</button>
+                  <output class="quantity-value" aria-live="polite">1</output>
+                  <button class="quantity-increase" type="button" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="add-to-cart" type="button">Add to cart</button>
+              </div>
+              <p class="cart-feedback" role="status" aria-live="polite"></p>
+
+              <form class="delivery-check">
+                <label for="delivery-pin">Check PIN code</label>
+                <div class="delivery-input-row">
+                  <input
+                    id="delivery-pin"
+                    name="pin"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    placeholder="Enter 6-digit PIN code"
+                    title="Enter a 6-digit PIN code"
+                    required
+                  />
+                  <button type="submit">Check PIN</button>
+                </div>
+                <p class="delivery-feedback" role="status" aria-live="polite"></p>
+              </form>
+
+              <div class="product-accordions">
+                <details>
+                  <summary>About this serum</summary>
+                  <p>
+                    A Vitamin C 10% serum for dull skin, dark spots, uneven tone, and
+                    loss of elasticity. Suitable for all skin types.
+                  </p>
+                </details>
+                <details>
+                  <summary>How to use</summary>
+                  <p>
+                    After cleansing and toning, apply 2-3 drops to your face. Gently
+                    tap and spread in circular motions, then let your skin absorb it.
+                    Use every day, morning and evening.
+                  </p>
+                </details>
+                <details>
+                  <summary>Ingredients</summary>
+                  <p>
+                    Vitamin C (Ethyl Ascorbic Acid), Acetyl Glucosamine, and
+                    Gluconolactone (PHA). Refer to the product packaging for the
+                    complete ingredient list.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <section
+          class="review-page-content customer-reviews-section"
+          id="reviews"
+          aria-labelledby="review-page-title"
+        >
+          <div class="review-page-copy">
+            <p class="product-eyebrow">REAL ROUTINES, REAL REVIEWS</p>
+            <h2 id="review-page-title">Customer <span>stories.</span></h2>
+            <p>
+              A customer-shared experience with the Vitamin C 10% Face Serum.
+            </p>
+            <p class="review-page-rating">
+              <span class="rating-stars" aria-hidden="true">★★★★★</span>
+              <span>4.5 / 5</span>
+              <span>·</span>
+              <span>2,290 reviews</span>
+            </p>
+          </div>
+          <figure class="review-page-media">
+            <img
+              src="./product-customer-review-cropped.png"
+              alt="Customer before-and-after photos and written testimonial from Sweatha S"
+            />
+          </figure>
+        </section>
+
+        <div class="store-main store-main--faq">
+          <section class="faq-section" id="faqs" aria-labelledby="faqs-title">
+            <p class="product-eyebrow">NEED TO KNOW</p>
+            <h2 id="faqs-title">Frequently asked questions</h2>
+            <details>
+              <summary>Can I use this serum every day?</summary>
+              <p>Introduce it gradually and follow the directions on the product packaging.</p>
+            </details>
+            <details>
+              <summary>Is online payment available?</summary>
+              <p>
+                Razorpay checkout is available after the server is configured with API keys.
+                Test-mode payments are recommended before switching to live credentials.
+              </p>
+            </details>
+            <details>
+              <summary>What are product specifications?</summary>
+              <p>
+                <strong>Product type:</strong> Face Serum<br />
+                <strong>Net quantity:</strong> 1 unit consists of 30ml Face Serum<br />
+                <strong>Shelf life:</strong> 18 months from the date of manufacturing<br />
+                <strong>Product dimensions (in cm):</strong> 4.0 x 4.0 x 11<br />
+                <strong>Country of origin:</strong> India<br />
+                <strong>SKU code:</strong> 8906128100139<br />
+                <strong>Manufactured &amp; marketed by:</strong> Uprising Science Pvt Ltd
+                (F-2109, RIICO Ind. Area, Ramchandrapura, Jaipur-302022, Rajasthan, India)<br />
+                <strong>Consumer Care address:</strong> Uprising Science Pvt Ltd
+                (F-2109, RIICO Ind. Area, Ramchandrapura, Jaipur-302022, Rajasthan, India)<br />
+                <strong>Consumer Care:</strong> help@beminimalist.co
+              </p>
+            </details>
+            <details>
+              <summary>What does vitamin C serum do for the skin?</summary>
+              <p>
+                Vitamin C serum is a powerful antioxidant that has the power to neutralise
+                free radicals, which in turn protects skin and prevents photo-ageing. The
+                exposure to UV leads to skin ageing and sagging of the skin. Regular usage
+                of Vitamin C can brighten the skin tone while reducing the signs of ageing.
+              </p>
+            </details>
+            <details>
+              <summary>Can I use Vitamin C in AM?</summary>
+              <p>
+                Yes! Vitamin C is an antioxidant and it neutralizes radicals. Ultraviolet
+                light emitted by the sun induces free radical formation in the skin and
+                that leads to photo aging and even cancer. Vitamin C is a great antioxidant
+                and it protects the skin against the harmful effects of the sun. So it’s
+                not only safe to use Vitamin C during the day, in fact is helpful to do
+                that. However, please note that Vitamin C is not a replacement for your
+                sunscreen and you should always layer your Vitamin C serum with a good
+                sunscreen when using Vitamin C during the day.
+              </p>
+            </details>
+            <details>
+              <summary>Does this need to be refrigerated?</summary>
+              <p>
+                We have used a stabilized Vitamin C derivative and formulated it carefully
+                at the right pH. Also, the product comes in a UV protective bottle, so the
+                product would remain stable when stored in a cool, dry area, away from
+                direct sunlight. Keeping the bottle in a refrigerator is not needed.
+              </p>
+            </details>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p>Copyright © 2026 <a href="#top">Minimalist</a>.</p>
+      </div>
+    </footer>
+
+    <dialog class="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-dialog-header">
+        <h2 id="cart-title">Your cart</h2>
+        <button class="cart-close" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-line" hidden>
+        <img src="./product-bottle.png" alt="" />
+        <div class="cart-line-information">
+          <strong>Vitamin C 10% Face Serum</strong>
+          <span>30 ml · ₹284</span>
+          <div class="cart-line-quantity">
+            <button class="cart-decrease" type="button" aria-label="Remove one">−</button>
+            <span class="cart-line-count">1</span>
+            <button class="cart-increase" type="button" aria-label="Add one">+</button>
+            <button class="cart-remove" type="button">Remove</button>
+          </div>
+        </div>
+        <strong class="cart-line-total">₹284</strong>
+      </div>
+      <p class="cart-empty">Your cart is empty.</p>
+      <form class="cart-customer-form" hidden>
+        <h3>Delivery details</h3>
+        <div class="cart-customer-fields">
+          <label class="cart-customer-field">
+            <span>Full name</span>
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              maxlength="100"
+              required
+            />
+          </label>
+          <label class="cart-customer-field">
+            <span>Phone number</span>
+            <input
+              id="customer-phone"
+              name="phone"
+              type="tel"
+              inputmode="numeric"
+              autocomplete="tel"
+              pattern="[6-9][0-9]{9}"
+              maxlength="10"
+              title="Enter a 10-digit Indian mobile number."
+              required
+            />
+          </label>
+          <label class="cart-customer-field">
+            <span>Email address</span>
+            <input
+              id="customer-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              maxlength="254"
+              required
+            />
+          </label>
+          <label class="cart-customer-field">
+            <span>Alternate phone number <small>(optional)</small></span>
+            <input
+              id="customer-alternate-phone"
+              name="alternatePhone"
+              type="tel"
+              inputmode="numeric"
+              autocomplete="tel"
+              pattern="[6-9][0-9]{9}"
+              maxlength="10"
+              title="Enter a 10-digit Indian mobile number."
+            />
+          </label>
+          <label class="cart-customer-field">
+            <span>PIN code</span>
+            <input
+              id="customer-pincode"
+              name="pincode"
+              type="text"
+              inputmode="numeric"
+              autocomplete="postal-code"
+              pattern="[0-9]{6}"
+              maxlength="6"
+              title="Enter a 6-digit PIN code."
+              required
+            />
+          </label>
+          <label class="cart-customer-field cart-customer-field--full">
+            <span>Delivery address</span>
+            <textarea
+              id="customer-address"
+              name="address"
+              autocomplete="street-address"
+              maxlength="256"
+              rows="3"
+              required
+            ></textarea>
+          </label>
+        </div>
+        <p class="cart-customer-note">
+          Contact and delivery details will be included in the Razorpay order for fulfillment.
+        </p>
+      </form>
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <strong>₹0</strong>
+      </div>
+      <button class="checkout-button" type="button" disabled>Proceed to checkout</button>
+      <p class="checkout-feedback" role="status" aria-live="polite">
+        Secure Razorpay checkout. Configure server-side API keys to enable payments.
+      </p>
+    </dialog>
+
+    <script src="./script.js"></script>
+    <script src="./product.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "minimalist-serum-site",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  }
+}

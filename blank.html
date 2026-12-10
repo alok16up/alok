@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d9d2c5" />
+    <title>Minimalist - Blank Page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav" aria-label="Main navigation">
+      <a class="brand" href="./index.html#top" aria-label="Minimalist home">
+        <img src="./Logo.png?v=refined" alt="Minimalist" />
+      </a>
+      <nav class="nav-actions" aria-label="Product information">
+        <a href="./index.html#reviews">Customer Reviews</a>
+        <a href="./index.html#faqs">FAQs</a>
+        <a class="buy-now" href="./index.html#product">Buy Now</a>
+      </nav>
+    </header>
+    <main class="ingredients-page" aria-label="Product ingredients">
+      <section class="ingredients-section" aria-labelledby="ingredients-title">
+        <div class="ingredients-copy">
+          <p class="ingredients-eyebrow"><span>01</span> / THE FORMULA</p>
+          <h1 id="ingredients-title">
+            Ingredients that make it <span>unique.</span>
+          </h1>
+
+          <div class="ingredient-list">
+            <article class="ingredient">
+              <div class="ingredient-heading">
+                <span class="ingredient-number">01</span>
+                <h2>Vitamin C <span>(Ethyl Ascorbic Acid)</span></h2>
+              </div>
+              <p>
+                Proven antioxidant that visibly brightens dull skin and fades
+                dark spots.
+              </p>
+            </article>
+
+            <article class="ingredient">
+              <div class="ingredient-heading">
+                <span class="ingredient-number">02</span>
+                <h2>Acetyl Glucosamine</h2>
+              </div>
+              <p>
+                Lightens skin tone and promotes synthesis of Hyaluronic Acid to
+                improve hydration.
+              </p>
+            </article>
+
+            <article class="ingredient">
+              <div class="ingredient-heading">
+                <span class="ingredient-number">03</span>
+                <h2>Gluconolactone <span>(PHA)</span></h2>
+              </div>
+              <p>
+                Gently exfoliates, functions as humectants and provides
+                protection from UV Radiations.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="ingredient-visual" aria-hidden="true">
+          <img
+            class="ingredient-panel-image"
+            src="./ingredient-product-panel.png"
+            alt=""
+          />
+        </aside>
+      </section>
+    </main>
+    <script>
+      let touchStartY = 0;
+      let touchStartScrollY = 0;
+      let navigatingBack = false;
+
+      function returnToAnimation() {
+        if (
+          window.scrollY <= 0 &&
+          !navigatingBack &&
+          window.history.length > 1
+        ) {
+          navigatingBack = true;
+          window.history.back();
+        }
+      }
+
+      window.addEventListener(
+        "wheel",
+        (event) => {
+          if (event.deltaY < 0) returnToAnimation();
+        },
+        { passive: true }
+      );
+      window.addEventListener(
+        "touchstart",
+        (event) => {
+          touchStartY = event.touches[0].clientY;
+          touchStartScrollY = window.scrollY;
+        },
+        { passive: true }
+      );
+      window.addEventListener(
+        "touchend",
+        (event) => {
+          if (
+            touchStartScrollY <= 0 &&
+            event.changedTouches[0].clientY > touchStartY + 40
+          ) {
+            returnToAnimation();
+          }
+        },
+        { passive: true }
+      );
+      window.addEventListener("keydown", (event) => {
+        if (["ArrowUp", "PageUp", "Home"].includes(event.key)) {
+          returnToAnimation();
+        }
+      });
+    </script>
+  </body>
+</html>
